@@ -1,15 +1,17 @@
-# Console & SQL — Linux + PostgreSQL
+<div align="center">
 
-[![Console](https://img.shields.io/badge/Console-Linux%20%7C%20SSH-2E5FA3?style=flat-square)](./)
-[![SQL](https://img.shields.io/badge/SQL-PostgreSQL-4169E1?style=flat-square)](./)
-[![Status](https://img.shields.io/badge/Status-Complete-green?style=flat-square)](./)
-[![Exercises](https://img.shields.io/badge/Exercises-6-blue?style=flat-square)](./)
+<img src=".github/readme/header.svg" width="100%" alt="Console &amp; SQL — Linux + PostgreSQL"/>
+
+[![Console](https://img.shields.io/badge/Console-Linux%20%7C%20SSH-2E5FA3?style=flat-square&labelColor=000000)](./) [![SQL](https://img.shields.io/badge/SQL-PostgreSQL-4169E1?style=flat-square&labelColor=000000)](./) [![Status](https://img.shields.io/badge/Status-Complete-3fb950?style=flat-square&labelColor=000000)](./) [![Exercises](https://img.shields.io/badge/Exercises-6-58a6ff?style=flat-square&labelColor=000000)](./)
+
+</div>
 
 🇺🇸 [English](#-english) · 🇪🇸 [Español](#-español)
 
-## 📌 At a glance · En resumen
+<a id="-at-a-glance--en-resumen"></a>
+<img src=".github/readme/s01.svg" width="100%" alt="At a glance · En resumen"/>
 
-| | |
+| Field · Campo | Detail · Detalle |
 |---|---|
 | **Type · Tipo** | Console log triage and SQL · Análisis de logs en consola y SQL |
 | **Context · Contexto** | TripleTen QA Engineering bootcamp, Sprint 7 |
@@ -18,9 +20,9 @@
 | **Result · Resultado** | Every query and command documented with its result · Cada consulta y comando documentado con su resultado |
 | **Skills · Habilidades** | grep and log filtering, GROUP BY / HAVING, CASE WHEN, JOINs · grep y filtrado de logs, GROUP BY / HAVING, CASE WHEN, JOINs |
 
----
+<a id="-english"></a>
+<img src=".github/readme/s02.svg" width="100%" alt="English"/>
 
-## 🇺🇸 English
 
 ### The Problem
 
@@ -105,9 +107,9 @@ Each query builds on the previous one in complexity, but each is independent and
 
 All exercises documented in `test-cases/` workbook and `exercises/` PDFs with full commands, queries, and result tables.
 
----
+<a id="-español"></a>
+<img src=".github/readme/s03.svg" width="100%" alt="Español"/>
 
-## 🇪🇸 Español
 
 ### El Problema
 
@@ -192,7 +194,9 @@ Cada consulta aumenta en complejidad, pero cada una es independiente y completab
 
 Todos los ejercicios documentados en el workbook `test-cases/` y en los PDFs de `exercises/` con comandos completos, consultas y tablas de resultados.
 
-## 📂 Deliverables · Entregables
+<a id="-deliverables--entregables"></a>
+<img src=".github/readme/s04.svg" width="100%" alt="Deliverables · Entregables"/>
+
 
 | File · Archivo | What it contains · Qué contiene |
 |---|---|
@@ -200,3 +204,16 @@ Todos los ejercicios documentados en el workbook `test-cases/` y en los PDFs de 
 | [`exercises/Sprint7_console_SQL_doc.pdf`](exercises/Sprint7_console_SQL_doc.pdf) | Full write-up of the console and SQL tasks · Documento completo de las tareas de consola y SQL |
 | [`exercises/Sprint7_SQL_companies_under100.pdf`](exercises/Sprint7_SQL_companies_under100.pdf) | Companies with fewer than 100 cars · Empresas con menos de 100 autos |
 | [`exercises/Sprint7_SQL_weather_exercise3.pdf`](exercises/Sprint7_SQL_weather_exercise3.pdf) | Weather classification query · Consulta de clasificación del clima |
+
+<br>
+
+<div align="center">
+
+<a href="https://github.com/AMluisXVI"><img src="https://img.shields.io/badge/MORE_PROJECTS-000000?style=flat-square&logo=github&logoColor=e6edf3"/></a>
+<a href="https://amluisxvi.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=flat-square&logo=googlechrome&logoColor=ffb86c"/></a>
+<a href="https://www.linkedin.com/in/amluis16/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=flat-square&logo=linkedin&logoColor=58a6ff"/></a>
+
+<br><br>
+<img src=".github/readme/footer.svg" width="100%"/>
+
+</div>
