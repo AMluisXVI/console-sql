@@ -7,6 +7,17 @@
 
 🇺🇸 [English](#-english) · 🇪🇸 [Español](#-español)
 
+## 📌 At a glance · En resumen
+
+| | |
+|---|---|
+| **Type · Tipo** | Console log triage and SQL · Análisis de logs en consola y SQL |
+| **Context · Contexto** | TripleTen QA Engineering bootcamp, Sprint 7 |
+| **Tools · Herramientas** | Linux CLI (grep, mkdir, redirects), PostgreSQL |
+| **Scope · Alcance** | 2 console exercises, 4 SQL queries on the Chicago Taxi DB · 2 ejercicios de consola, 4 consultas SQL sobre Chicago Taxi DB |
+| **Result · Resultado** | Every query and command documented with its result · Cada consulta y comando documentado con su resultado |
+| **Skills · Habilidades** | grep and log filtering, GROUP BY / HAVING, CASE WHEN, JOINs · grep y filtrado de logs, GROUP BY / HAVING, CASE WHEN, JOINs |
+
 ---
 
 ## 🇺🇸 English
@@ -100,7 +111,7 @@ All exercises documented in `test-cases/` workbook and `exercises/` PDFs with fu
 
 ### El Problema
 
-**Un servidor se cae a las 2 AM. Los logs muestran errores HTTP 500. El desarrollador está dormido. ¿Qué hacés?**
+**Un servidor se cae a las 2 AM. Los logs muestran errores HTTP 500. El desarrollador está dormido. ¿Qué haces?**
 
 La mayoría de los testers manuales no pueden responder eso. Prueban la UI, reportan bugs en Jira, pero cuando el problema está en un archivo de log — "encontrá todas las solicitudes del rango IP 233.201.* en diciembre 2019" — no tienen las herramientas.
 
@@ -151,7 +162,7 @@ Las habilidades de este proyecto son la diferencia entre:
 | **PostgreSQL** | Base de datos relacional estándar de la industria. Las habilidades transferibles a MySQL, SQL Server, etc. |
 | **Chicago Taxi DB** | Un dataset del mundo real con un esquema genuino. No es un ejemplo de juguete — datos reales de viajes. |
 
-Sin IDE, sin test runner, sin herramientas fancy. Solo la terminal y la base de datos. Cuando investigás un incidente en producción, eso es todo lo que tenés.
+Sin IDE, sin test runner, sin herramientas fancy. Solo la terminal y la base de datos. Cuando investigas un incidente en producción, eso es todo lo que tienes.
 
 ### Cómo se Fragmentó
 
@@ -180,3 +191,12 @@ Cada consulta aumenta en complejidad, pero cada una es independiente y completab
 | SQL — Viajes por Empresa | 1 | Flash Cab: 19,558 viajes en el fin de semana. Ranking completo. |
 
 Todos los ejercicios documentados en el workbook `test-cases/` y en los PDFs de `exercises/` con comandos completos, consultas y tablas de resultados.
+
+## 📂 Deliverables · Entregables
+
+| File · Archivo | What it contains · Qué contiene |
+|---|---|
+| [`test-cases/Luis_Manco_Sprint7_Console_SQL_v1.xlsx`](test-cases/Luis_Manco_Sprint7_Console_SQL_v1.xlsx) | Commands, queries and results · Comandos, consultas y resultados |
+| [`exercises/Sprint7_console_SQL_doc.pdf`](exercises/Sprint7_console_SQL_doc.pdf) | Full write-up of the console and SQL tasks · Documento completo de las tareas de consola y SQL |
+| [`exercises/Sprint7_SQL_companies_under100.pdf`](exercises/Sprint7_SQL_companies_under100.pdf) | Companies with fewer than 100 cars · Empresas con menos de 100 autos |
+| [`exercises/Sprint7_SQL_weather_exercise3.pdf`](exercises/Sprint7_SQL_weather_exercise3.pdf) | Weather classification query · Consulta de clasificación del clima |
